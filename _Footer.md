@@ -1,5 +1,4 @@
-
-<div align="center">
+<div align="cent[🐛 **Report Issues**](https://github.com/0xneobyte/VaultAI/issues) • [💡 **Feature Requests**](https://github.com/0xneobyte/VaultAI/issues/new) • [🗣️ **Discussions**](https://github.com/0xneobyte/VaultAI/discussions) • [❓ **Troubleshooting**](Troubleshooting) • [🤝 **Contributing**](Contributing-Guide)r">
 
 ---
 
@@ -11,7 +10,7 @@
 
 ### 📚 Quick Navigation
 
-[🏠 **Home**](Home) • [⚡ **Getting Started**](Getting-Started) • [🎯 **Deep Editor**](Deep-Editor-Integration) • [✨ **Custom Prompts**](Custom-Prompts-Guide) • [⌨️ **Shortcuts**](Keyboard-Shortcuts) • [🛠️ **Installation**](Installation-Guide)
+[🏠 **Home**](Home) • [⚡ **Getting Started**](Getting-Started) • [🎯 **Deep Editor**](Deep-Editor-Integration) • [✨ **Custom Prompts**](Custom-Prompts-Guide) • [⌨️ **Shortcuts**](Keyboard-Shortcuts) • [🛠️ **Installation**](Installation-Guide) • [💡 **Tips & Tricks**](Tips-and-Tricks)
 
 ### 💬 Community & Support
 
@@ -19,7 +18,7 @@
 
 ---
 
-**Made with ❤️ by [Neo](https://github.com/0xneobyte)** • *Transforming note-taking with AI*
+**Made with ❤️ by [Neo](https://github.com/0xneobyte)** • _Transforming note-taking with AI_
 
 [![Buy Me A Coffee](https://img.shields.io/badge/☕-Buy%20Me%20A%20Coffee-yellow?style=flat-square)](https://www.buymeacoffee.com/0xneobyte)
 
