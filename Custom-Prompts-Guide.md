@@ -1,221 +1,110 @@
-# ✨ Custom Prompts System
+# Custom Prompts Guide
 
-Create powerful, reusable prompts that adapt to your content. The Custom Prompts system transforms VaultAI from a simple chat tool into a personalized AI toolkit tailored to your exact workflow needs.
+Create reusable AI commands that adapt to your content using smart placeholders.
 
-## 🎯 What Are Custom Prompts?
+## What Are Custom Prompts?
 
-Custom Prompts are reusable AI instructions that you create once and use forever. They can:
-- **Adapt to any content** using smart placeholders
-- **Execute instantly** via Command Palette or chat interface
-- **Save time** by automating repetitive AI tasks
-- **Maintain consistency** in tone and output style
+Reusable AI instructions that:
+- Adapt to any content with placeholders
+- Execute instantly via Command Palette or chat
+- Save time on repetitive tasks
+- Maintain consistent output quality
 
-Think of them as your personal AI commands, designed for exactly how you work.
+## Creating Prompts
 
-## 🚀 Creating Your First Custom Prompt
+1. **Settings** → **VaultAI** → **Custom Prompts** → **Add Prompt**
+2. Fill in:
+   - **Name**: Short identifier (e.g., "Summarize", "Improve")
+   - **Description**: What it does
+   - **Prompt Content**: Your instruction with placeholders
 
-### Step 1: Access the Prompt Manager
-1. Open **Obsidian Settings** (`Ctrl/Cmd + ,`)
-2. Navigate to **Community Plugins → VaultAI**
-3. Scroll to **"Custom Prompts"** section
-4. Click **"Add Prompt"**
+## Smart Placeholders
 
-### Step 2: Design Your Prompt
-Fill in the prompt details:
+**`{{selection}}`** - Currently selected text
+**`{{content}}`** - Full note content
+**`{{title}}`** - Current note title
 
-**Name**: Short, memorable identifier (e.g., "Blog Intro", "Meeting Summary")
-**Description**: What this prompt does (helps with organization)
-**Prompt Content**: Your AI instruction with placeholders
+## Example Prompts
 
-### Step 3: Use Smart Placeholders
-- **`{{selection}}`** - Currently selected text
-- **`{{content}}`** - Full content of current note
-- **`{{title}}`** - Current note title
-
-## 🧠 Smart Placeholders Explained
-
-### `{{selection}}` - Selected Text
-Perfect for processing specific portions of your content:
-
+**Improve Writing**
 ```
-Analyze this text and identify the main themes: {{selection}}
+Improve this text for clarity and flow: {{selection}}
 ```
 
-**Use cases:**
-- Summarizing paragraphs
-- Explaining complex concepts
-- Improving specific sentences
-- Translating selected passages
-
-### `{{content}}` - Full Note Content
-Processes your entire document:
-
+**Create Summary**
 ```
-Create a comprehensive summary of this note: {{content}}
+Create a brief summary of this note: {{content}}
 ```
 
-**Use cases:**
-- Document summaries
-- Creating abstracts
-- Generating outlines
-- Full-text analysis
-
-### `{{title}}` - Note Title
-Uses your note's title for context:
-
+**Explain Concept**
 ```
-Based on the title "{{title}}", suggest 5 key topics to cover in this note.
+Explain this concept in simple terms: {{selection}}
 ```
 
-**Use cases:**
-- Topic brainstorming
-- Content planning
-- Title-based suggestions
-
-## 🎨 Powerful Prompt Examples
-
-### 📝 Writing Enhancement
-
-**"Polish Paragraph"**
+**Meeting Notes**
 ```
-Improve this paragraph for clarity, flow, and engagement while maintaining the original meaning: {{selection}}
+Extract action items from these meeting notes: {{content}}
 ```
 
-**"Expand Idea"**
+**Academic Tone**
 ```
-Take this concept and expand it with examples, explanations, and supporting details: {{selection}}
-```
-
-**"Academic Tone"**
-```
-Rewrite this text in a formal academic tone suitable for research papers: {{selection}}
+Rewrite this in formal academic style: {{selection}}
 ```
 
-### 📊 Content Analysis
+## Using Prompts
 
-**"Key Insights"**
-```
-Analyze this content and extract the 5 most important insights: {{content}}
-```
-
-**"Create Outline"**
-```
-Generate a detailed outline based on this content: {{content}}
-```
-
-**"Find Gaps"**
-```
-Review this content and identify what important information might be missing: {{content}}
-```
-
-### 🎯 Productivity Boosters
-
-**"Meeting Action Items"**
-```
-Extract all action items and decisions from these meeting notes: {{content}}
-```
-
-**"Email Draft"**
-```
-Create a professional email based on these key points: {{selection}}
-```
-
-**"Social Media Post"**
-```
-Turn this content into an engaging social media post: {{selection}}
-```
-
-## ⚡ Using Your Custom Prompts
-
-### Method 1: Chat Interface
+**Via Chat Interface**
 1. Open VaultAI chat
-2. Click the **📝 Prompts** button
-3. Select your prompt from the dropdown
-4. Watch as placeholders auto-fill with your content
+2. Click 📝 Prompts button
+3. Select your prompt
 
-### Method 2: Command Palette
+**Via Command Palette**
 1. Press `Ctrl/Cmd+P`
-2. Search for "Custom Prompt: [Your Prompt Name]"
-3. Execute instantly - no chat interface needed
+2. Search "Custom Prompt: [name]"
+3. Execute instantly
 
-### Method 3: Assign Hotkeys
-1. Go to **Obsidian Settings → Hotkeys**
-2. Search for your custom prompt
-3. Assign a keyboard shortcut
-4. Execute with a key combination
+**Via Hotkeys**
+1. **Settings** → **Hotkeys**
+2. Search for your prompt
+3. Assign keyboard shortcut
 
-## 🎯 Advanced Prompt Strategies
+## Advanced Prompts
 
-### Multi-Step Prompts
-Create complex instructions for sophisticated outputs:
-
+**Multi-Step Instructions**
 ```
-Analyze this research paper and provide:
-1. A 2-sentence summary
-2. The main methodology used
-3. Key findings (bullet points)
-4. Potential limitations
-5. Suggestions for future research
-
-Content: {{content}}
-```
-
-### Context-Aware Prompts
-Design prompts that adapt to different scenarios:
-
-```
-Based on the content type and context, provide appropriate feedback:
-- For academic writing: Focus on argument strength and evidence
-- For creative writing: Focus on narrative flow and engagement
-- For business writing: Focus on clarity and persuasiveness
+Analyze this text and provide:
+1. Main themes (3-5 items)
+2. Key insights
+3. Potential questions
 
 Content: {{selection}}
 ```
 
-### Role-Based Prompts
-Create prompts that assume specific expertise:
-
+**Role-Based Prompts**
 ```
-As an expert editor, review this text and provide:
-- Grammar and style improvements
-- Suggestions for better word choice
-- Recommendations for structure
-- Overall readability score
+As a professional editor, review this text for:
+- Grammar and style
+- Clarity improvements
+- Structure suggestions
 
-Text to review: {{selection}}
+Text: {{selection}}
 ```
 
-## 🔧 Pro Tips for Effective Prompts
+## Tips
 
-**🎯 Be Specific**
-- Instead of "improve this", try "improve clarity and remove redundancy"
-- Specify the type of output you want (bullet points, paragraphs, etc.)
+- Be specific in instructions
+- Test prompts with different content types
+- Use action words: "analyze", "improve", "create"
+- Organize prompts by purpose (writing, analysis, etc.)
+- Keep names short and memorable
 
-**📝 Set Context**
-- Include role context: "As a marketing expert..."
-- Specify the audience: "for beginners" or "for professionals"
+## Management
 
-**⚡ Use Action Words**
-- "Analyze", "Summarize", "Expand", "Improve", "Transform"
-- Clear verbs lead to better results
+**Edit Prompts**: Settings → VaultAI → Custom Prompts
+**Delete Unused**: Regular cleanup for better organization
+**Export/Import**: Copy plugin folder to share prompts
 
-**🎨 Template Patterns**
-- **Analysis**: "Analyze X and provide Y in Z format"
-- **Transformation**: "Convert X into Y while maintaining Z"
-- **Generation**: "Based on X, create Y that includes Z"
+## Next Steps
 
-## 🔄 Managing Your Prompt Library
-
-### Organization Tips
-- **Group by purpose**: Writing, Analysis, Productivity
-- **Use clear names**: "Blog-Intro-Generator" vs "Prompt1"
-- **Regular cleanup**: Remove unused prompts
-
-### Sharing Prompts
-- Export prompt configurations
-- Share with team members
-- Build organizational prompt libraries
-
----
-
-> 🎉 **Ready to level up?** Combine Custom Prompts with [Deep Editor Integration](Deep-Editor-Integration) for the ultimate AI-powered writing experience!
+- [Deep Editor Integration](Deep-Editor-Integration) - Combine with Insert Mode
+- [Keyboard Shortcuts](Keyboard-Shortcuts) - Speed up prompt access
